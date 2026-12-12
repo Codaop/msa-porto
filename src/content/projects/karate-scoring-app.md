@@ -5,7 +5,7 @@ role: "Fullstack Web Developer (Frontend Focused)"
 tech: ["Laravel", "JavaScript", "HTML/CSS"]
 type: "team"
 summary: "A paid client project for a web-based karate scoring platform for middle school coaches. Built as a Laravel monolith from requirements through feature development."
-images: ["/projects/karate-scoring-1.png", "/projects/karate-scoring-2.svg"]
+images: ["/projects/karate-scoring-1.png"]
 date: "2025"
 featured: true
 ---

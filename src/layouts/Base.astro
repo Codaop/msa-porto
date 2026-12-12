@@ -31,9 +31,27 @@ const {
       <slot />
     </main>
     <footer>
-      <span class="green">~/</span> syauqy | built with astro, styled like kali
+      <span class="green">~/</span> Muhammad Syauqy Arrayyan | Portofolio
       <br />© {new Date().getFullYear()} · syauqy.arrayyan@gmail.com ·
-      <span class="green">Gresik, East Java, ID</span>
+      <span class="green"> Gresik, East Java, ID</span>
     </footer>
+    <script>
+      document.querySelectorAll<HTMLAnchorElement>("a.back").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          if (!document.referrer) return;
+
+          const previousPage = new URL(document.referrer);
+          if (
+            previousPage.origin !== window.location.origin ||
+            previousPage.pathname !== "/"
+          ) {
+            return;
+          }
+
+          event.preventDefault();
+          window.history.back();
+        });
+      });
+    </script>
   </body>
 </html>
